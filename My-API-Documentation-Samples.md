@@ -21,9 +21,13 @@ Explain the kinds of requests you can send and the responses you can expect to r
 ## Functionality
 Explain what you can actually do with the API.
 
+As a developer using the Stripe API, you can:
+-Check the balance on a credit card.
 
+### Balance
+You can use the balance request to find the available credit card spend amount.
 
-
-
+Only the GET operation is possible.
+Endpoint: {{baseUrl}}/v1/balance
 
  
