@@ -27,7 +27,7 @@ As a developer using the Stripe API, you can:
 ### Balance
 You can use the balance request to find the available credit card spend amount.
 
-Only the GET operation is possible.
-Endpoint: {{baseUrl}}/v1/balance
+Only the `GET` operation is possible.
+Endpoint: `{{baseUrl}}/v1/balance`
 
  
