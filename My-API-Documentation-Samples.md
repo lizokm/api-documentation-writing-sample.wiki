@@ -30,4 +30,31 @@ You can use the balance request to find the available credit card spend amount.
 Only the `GET` operation is possible.
 Endpoint: `{{baseUrl}}/v1/balance`
 
+Responses will return standard codes.
+
+Response code `200: OK`
+
+{
+    "object": "balance",
+    "available": [
+        {
+            "amount": 0,
+            "currency": "usd",
+            "source_types": {
+                "card": 0
+            }
+        }
+    ],
+    "livemode": false,
+    "pending": [
+        {
+            "amount": 0,
+            "currency": "usd",
+            "source_types": {
+                "card": 0
+            }
+        }
+    ]
+}
+
  
