@@ -34,27 +34,30 @@ Responses will return standard codes.
 
 Response code `200: OK`
 
-{
-    "object": "balance",
-    "available": [
-        {
-            "amount": 0,
-            "currency": "usd",
-            "source_types": {
-                "card": 0
-            }
-        }
-    ],
-    "livemode": false,
-    "pending": [
-        {
-            "amount": 0,
-            "currency": "usd",
-            "source_types": {
-                "card": 0
-            }
-        }
-    ]
-}
+`{`
+    `"object": "balance",`
+    `"available": [`
+        `{`
+            `"amount": 0,`
+            `"currency": "usd",`
+            `"source_types": {`
+                `"card": 0`
+            `}`
+        `}`
+    `],`
+    `"livemode": false,`
+    `"pending": [`
+        `{`
+            `"amount": 0,`
+            `"currency": "usd",`
+            `"source_types": {`
+                `"card": 0`
+            `}`
+        `}`
+    `]`
+`}`
 
+#### Parameters:
+
+`parameter1` - this is when you should use it; type (integer/string/JSON file etc.); optional/mandatory; do we have prefixed values; enter an example...
  
